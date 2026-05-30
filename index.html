@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head><title>Redirecting…</title></head>
+<body>
+<script>
+  var APP_URL = "http://localhost:3000";
+  window.location.replace(
+    APP_URL.replace(/\/$/, "") + "/api/auth/tiktok/callback" + window.location.search
+  );
+</script>
+</body>
+</html>
